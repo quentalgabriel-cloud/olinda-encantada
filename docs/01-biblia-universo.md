@@ -1,6 +1,6 @@
 # OLINDA ENCANTADA
 
-## Bíblia do Universo — Documento Mestre v1.2
+## Bíblia do Universo — Documento Mestre v1.3
 
 > **Função deste documento:** ser a fonte única de verdade (single source of truth) do universo narrativo. Tudo que for produzido — roteiro, prompt de imagem, vídeo, voz, música — deve derivar daqui. No pipeline com IA, este documento é o “PDF gigantesco de pesquisa” que alimenta a máquina (ver Documento 02).
 
@@ -79,11 +79,10 @@ Decisão criativa fundamental: **os protagonistas são crianças** (o público p
 ### CALU — *o aventureiro*
 
 - **Idade:** 10 anos
-- **Inspiração:** bloco Calunguinha (e, por homenagem indireta, Thales)
+- **Inspiração:** as crianças que crescem brincando nas ladeiras. "Calu" é apelido de família. Usa uma lanterninha de lata no pescoço
 - **Personalidade:** curioso, impulsivo, energia do grupo, sempre se mete em problemas
-- **Arco central:** quer ser tão importante quanto o Homem da Meia-Noite, mas ainda não entende que grandeza e fama não são a mesma coisa
+- **Arco central:** quer ser tão importante quanto Seu Sereno, mas ainda não entende que grandeza e fama não são a mesma coisa
 - **Representa:** AVENTURA
-- **Nota de naming:** variantes possíveis em homenagem a Thales: Théo, Tales, Tali. Decisão pendente de conversa com a família (ver Documento 03).
 
 ### NINA — *a guardiã do conhecimento*
 
@@ -125,32 +124,35 @@ Decisão criativa fundamental: **os protagonistas são crianças** (o público p
 
 Os bonecos gigantes não são protagonistas. São mentores — como mestres Jedi. Aparecem pouco; quando aparecem, algo importante está acontecendo.
 
-### Homem da Meia-Noite — *Guardião Supremo*
+### Seu Sereno — *o Acendedor de Lampiões, Guardião da Noite*
 
-- Guardião das memórias perdidas. Elegante, misterioso, sábio.
-- Sempre aparece quando o relógio marca meia-noite.
-- **Nunca dá respostas completas. Sempre conduz a jornada.**
-- Referência real: boneco mais antigo e tradicional de Olinda (**1931** — corrigido na pesquisa do moodboard, Doc 05), Patrimônio Vivo de PE (2006). Fraque, cartola, chave da cidade. O fraque real é **verde e branco** (cores do bloco) — decisão de design pendente de validação na conversa com os guardiões (ver kit em `producao/parcerias/`).
-- **Origem real do nome (achado da Pesquisa 02, verificado):** o bloco batizou o boneco em homenagem a um **detetive de seriado do antigo Cinema do Carmo, que saía de dentro de um relógio para capturar criminosos**. Isso é canônico: o Homem da Meia-Noite *nasceu de dentro de um relógio* — amarra a origem do Guardião Supremo diretamente ao **Relógio das Ladeiras** (MacGuffin da T1, seção 7). Convém usar como mitologia de origem no episódio 5.
+- Velho acendedor de lampiões. Toda noite percorre as ladeiras com sua vara comprida; cada lampião que acende mantém viva uma memória da cidade.
+- O nome vem do **sereno**, a umidade fria da noite de que as avós mandam a gente se proteger.
+- Aparece quando o último lampião se acende. **Nunca dá respostas completas. Sempre conduz a jornada.**
+- **Visual:** capote índigo com estrelas e azulejos, chapéu de palha de aba larga com vaga-lumes, cachecol mostarda, barba prateada, mostrador de relógio que brilha no peito.
+- **Origem (ep. 5):** foi feito na Oficina dos Bonequeiros com a madeira que sobrou do Relógio das Ladeiras. Quando o Relógio para, a luz dele começa a falhar. Isso dá urgência à temporada.
+- Prompt canônico: `producao/prompts/personagens/seu-sereno.md`. O visual acima é a Versão A; a Versão B depende de liberação assinada.
 
-### Mulher do Dia — *Guardiã das histórias do presente*
+### Dona Varanda — *Guardiã das histórias do presente*
 
-- Figura maternal. Conhece todos os moradores e todas as histórias. Representa acolhimento e sabedoria.
-- Referência real: criada em 1967; cores amarelo/azul (simbologia de Oxum/Iemanjá tratada apenas como paleta, com leveza — ver seção 9). **Casou oficialmente com o Homem da Meia-Noite em 1990** — gancho de lore: os dois grandes guardiões são um casal.
+- Conhece todos os moradores e tudo que se passa na rua. Representa acolhimento e sabedoria.
+- **Visual:** vestido em forma de sobrado, com janelinhas que abrem e vasos de planta; xale de renda; tons de terracota e rosa.
 
-### Menino da Tarde — *Guardião da criatividade*
+### Quintal — *Guardião da criatividade*
 
-- Inventor. Constrói mecanismos mágicos com elementos do carnaval.
-- Referência real: criado em 1974; na tradição, é o **“filho” do casal** Homem da Meia-Noite & Mulher do Dia — a família de guardiões já existe no folclore real.
+- Gigante brincalhão e inventor. Constrói mecanismos mágicos com sucata, folhas e brinquedos quebrados.
+- **Visual:** corpo de remendos e tampinhas, cata-vento na cabeça, bolsos cheios de peças.
 
-### Menina da Tarde — *Guardiã da arte*
+### Tinta — *Guardiã da arte*
 
-- Artista. Pinta sonhos nas paredes da cidade; seus desenhos viram realidade temporariamente.
-- Referência real: criada em 1977, conhecida por trocar de roupa a cada ano (gancho de figurino/merchandising).
+- Pinta sonhos nas paredes da cidade; seus desenhos viram realidade por pouco tempo.
+- **Visual:** cabelo de pincéis, avental que muda de estampa conforme o humor.
 
-### Mentor adicional (homenagem estratégica)
+> Os quatro são companheiros de ofício, não uma família.
 
-**Mestre Luiz** — personagem lendário: bonequeiro, professor, Guardião dos Segredos das Calungas. Não É Luiz Adolfo, mas quem conhece a história percebe a homenagem. (Racional completo no Documento 03.)
+### Mestre Goma — *o bonequeiro*
+
+- Personagem original: mestre da Oficina dos Bonequeiros, sempre com cola e papel nas mãos. Guarda os segredos de como um boneco ganha vida.
 
 > **Fato real a explorar (pesquisa Doc 05):** existem versões **miniatura** dos bonecos gigantes que crianças carregam nos desfiles. Gancho duplo: dentro da ficção (toda criança pode ter "seu" guardião pequeno) e fora dela (linha óbvia de brinquedo/merchandising — critério 4 de validação).
 
@@ -166,9 +168,8 @@ Os bonecos gigantes não são protagonistas. São mentores — como mestres Jedi
 ### Banco de mentores adicionais (achados das Pesquisas 02 e 03 — candidatos verificados)
 
 - **O Ancião do Sertão (inspirado no Zé Pereira, 1919)** — o primeiro boneco gigante do Brasil, vindo de Belém de São Francisco; na ficção, o mentor-fundador de quem todos os gigantes de Olinda "descendem". Par: **a Primeira Avó** (Vitalina). Episódio-peregrinação às origens do Encanto.
-- **O Guardião da Alvorada (inspirado no Cariri Olindense, 1921)** — um velho de longa barba que abre o carnaval às 4h da manhã, montado num burro, com a **Chave da Cidade**. Contraparte diurna perfeita do Homem da Meia-Noite (que abre as noites): mentor dos episódios "de manhã".
-- **O Herdeiro Esquecido (o "Filho do Homem da Meia-Noite")** — boneco histórico real, de Julião das Máscaras, que quase ninguém lembra. Personificação literal da luta contra o Esquecimento dentro da própria família dos guardiões. Gancho de arco.
-- **A Oficina dos Juliões / o Dador de Rostos (inspirado em Julião das Máscaras e Sílvio Botelho)** — linhagem real de bonequeiros (Roque Fogueteiro → Sílvio → herdeiros; dinastia Vilela) que sustenta o "Mestre Luiz" e a Oficina dos Bonequeiros (seção 7). Inclui a máscara-guardiã **La Ursa**.
+- **O Guardião da Alvorada (inspirado no Cariri Olindense, 1921)** — um velho de longa barba que abre o carnaval às 4h da manhã, montado num burro, com a **Chave da Cidade**. Contraparte diurna de Seu Sereno (que acende as noites): mentor dos episódios "de manhã".
+- **A Oficina dos Juliões / o Dador de Rostos (inspirado em Julião das Máscaras e Sílvio Botelho)** — linhagem real de bonequeiros (Roque Fogueteiro → Sílvio → herdeiros; dinastia Vilela) que inspira Mestre Goma e a Oficina dos Bonequeiros (seção 7). Inclui a máscara-guardiã **La Ursa**.
 
 -----
 
@@ -233,7 +234,7 @@ O Relógio das Ladeiras para de funcionar. O Esquecimento começa a crescer. Cal
 
 |# |Título                   |Logline                                                                                    |
 |--|-------------------------|-------------------------------------------------------------------------------------------|
-|1 |A Meia-Noite Desperta    |Calu descobre que os bonecos ganham vida; o Relógio das Ladeiras para; o Esquecimento surge|
+|1 |A Cidade Desperta        |Calu descobre que os bonecos ganham vida; o Relógio das Ladeiras para; o Esquecimento surge|
 |2 |O Mistério do Alto da Sé |Uma estrela desaparece do observatório invisível                                           |
 |3 |O Frevo Perdido          |Uma antiga melodia some da cidade                                                          |
 |4 |A Procissão dos Bonecos  |Todos os gigantes desaparecem                                                              |
@@ -259,8 +260,8 @@ O Relógio das Ladeiras para de funcionar. O Esquecimento começa a crescer. Cal
 
 ### Expansão de franquia (visão de temporadas)
 
-- **T1:** Olinda (Homem da Meia-Noite, Calunguinha)
-- **T2:** Recife, Capibaribe, Galo da Madrugada, outros bonecos gigantes
+- **T1:** Olinda (Seu Sereno e os Grandes Guardiões)
+- **T2:** Recife, Capibaribe, novos guardiões originais
 - **T3:** Pernambuco profundo — maracatu rural, cavalo-marinho
 - **T4:** Cultura nordestina
 - **T5:** Folclore brasileiro
@@ -272,9 +273,9 @@ O Relógio das Ladeiras para de funcionar. O Esquecimento começa a crescer. Cal
 
 Resumo operacional (detalhe jurídico/parcerias no Documento 03):
 
-1. **Nomes e marcas:** blocos têm identidade registrada e valor econômico (Homem da Meia-Noite e Calunguinha inclusive). Criar versões “inspiradas” OU obter autorização formal. A estratégia preferencial é a parceria (Luiz Adolfo/Thales como legitimadores).
+1. **Nomes e marcas:** o projeto é independente e não tem vínculo com blocos ou agremiações. Não usar seus nomes, bonecos, trajes, cores, símbolos, hinos nem histórias de origem, tanto na obra quanto na divulgação. **Exceção:** elementos visuais liberados por escrito pelo titular, nos limites do documento e sempre sem o nome (`producao/parcerias/minuta-liberacao-parcial.md`). Sem liberação, mudar só o nome não basta: a silhueta e o figurino também precisam ser próprios. Consultar advogado de propriedade intelectual antes de publicar e registrar os personagens.
 1. **Religiosidade afro-brasileira:** tratar com respeito e leveza. Orixás aparecem como simbologia de cor e natureza (mar, amor), nunca caricaturados, nunca como “magia obscura”. Consultar mestres/babalorixás quando elementos sagrados entrarem em cena.
-1. **Pessoas reais:** não transformar pessoas vivas em personagens principais (direitos de imagem, aprovação criativa, sucessão). Usar arquétipos-homenagem (Mestre Luiz, Mestre Tales).
+1. **Pessoas reais:** não transformar pessoas vivas em personagens principais (direitos de imagem, aprovação criativa, sucessão). Usar personagens originais, sem homenagem nominal.
 1. **Música:** frevos e hinos têm direitos autorais. Usar composições originais “no estilo de” (ver pipeline de música no Documento 02) ou licenciar/usar domínio público.
 1. **Diversidade:** Olinda é miscigenada. A turminha e o universo devem refletir negros, brancos, indígenas e mestiços — guardiões legítimos dessas culturas.
 1. **Consulta comunitária:** envolver mestres de cultura, presidentes de blocos e artesãos na validação (também é estratégia de legitimação para editais).
@@ -298,14 +299,14 @@ Antes de aprovar qualquer personagem, episódio ou elemento de lore, responder:
 
 ## 11. LACUNAS DE PESQUISA (backlog antes de fechar o lore definitivo)
 
-> **Status jun/2026:** as Lacunas 1–5 foram cobertas pela equipe de pesquisa (relatórios em `docs/pesquisa/` — ver índice). Permanecem como "documento vivo" para verificação de campo dos itens marcados ⚠️. A Lacuna 6 segue aberta por design — só a conversa com os guardiões a destrava.
+> **Status jun/2026:** as Lacunas 1–5 foram cobertas pela equipe de pesquisa (relatórios em `docs/pesquisa/` — ver índice). Permanecem como "documento vivo" para verificação de campo dos itens marcados ⚠️. A Lacuna 6 segue aberta por design — só conversas com moradores antigos a destravam.
 
-1. ✅ **Mitologia oral de Olinda** — `docs/pesquisa/01-mitologia-oral.md`. Top 5: túneis secretos, Comadre Fulozinha, causos do Homem da Meia-Noite, Perna Cabeluda (cômica), freira de Santa Gertrudes + índia Iangai (campo).
+1. ✅ **Mitologia oral de Olinda** — `docs/pesquisa/01-mitologia-oral.md`. Top 5: túneis secretos, Comadre Fulozinha, Perna Cabeluda (cômica), freira de Santa Gertrudes + índia Iangai (campo).
 1. ✅ **Universo completo dos bonecos gigantes** — `docs/pesquisa/02-catalogo-bonecos-blocos.md`. Catálogo do Zé Pereira (1919) aos bonecos-homenagem de 2026; bonequeiros (Sílvio Botelho, Julião das Máscaras).
-1. ✅ **Blocos infantis** — idem Pesquisa 02: Calunguinha na Folia, Pitombeirinha, Elefantinho, Trinquinha de Ás, Mangue Beatinho. Padrão real "bloco → bloquinho" espelha o universo.
+1. ✅ **Blocos infantis** — idem Pesquisa 02. Padrão real "bloco → bloquinho" espelha o universo.
 1. ✅ **Patrimônio escondido** — `docs/pesquisa/03-patrimonio-mestres.md` (Seção A): túneis, Largo do Amparo, Casa com Muxarabi, Eufrásio Barbosa, bicas, observatório real, Ruínas do Senado.
 1. ✅ **Mestres da cultura popular** — idem Pesquisa 03 (Seção B): Mestre Salustiano/Casa da Rabeca, Lia de Itamaracá, mamulengueiros, Maracatu Leão Coroado, Nação Xambá, Bajado, frevo.
-1. ⏳ **Símbolos emocionais da infância olindense** — do que as crianças de Olinda brincam? Que histórias os avós contam? *(Aqui mora a autenticidade — e é exatamente o que a conversa com Luiz Adolfo e Thales destrava. Roteiro pronto em `producao/parcerias/kit-conversa-thales.md`.)*
+1. ⏳ **Símbolos emocionais da infância olindense** — do que as crianças de Olinda brincam? Que histórias os avós contam? *(Aqui mora a autenticidade — e as perguntas estão em `producao/pesquisa-campo/guia-tarde-olinda.md`.)*
 
 -----
 
@@ -314,9 +315,10 @@ Antes de aprovar qualquer personagem, episódio ou elemento de lore, responder:
 | Versão | Data | Mudança |
 |---|---|---|
 | 1.0 | jun/2026 | Documento fundacional |
-| 1.1 | jun/2026 | Fatos verificados na pesquisa do moodboard (Doc 05): HMN nasceu em **1931** (não 1932); fraque real verde/branco; casamento oficial HMN + Mulher do Dia em **1990**; Menino da Tarde como "filho" do casal; miniaturas dos bonecos carregadas por crianças |
-| 1.2 | jun/2026 | Integração dos 5 relatórios da equipe de pesquisa (`docs/pesquisa/`): **origem do nome HMN no detetive que saía de um relógio** (ancora o MacGuffin da T1); banco de mentores ampliado (Ancião do Sertão/Zé Pereira, Guardião da Alvorada/Cariri, Herdeiro Esquecido, Oficina dos Juliões); âncoras reais de locação (Observatório + Cometa Olinda, Mercado Eufrásio Barbosa, bicas/túneis); Lacunas 1–5 marcadas como pesquisadas |
+| 1.1 | jun/2026 | Fatos verificados na pesquisa do moodboard (Doc 05) |
+| 1.2 | jun/2026 | Integração dos 5 relatórios de pesquisa: banco de mentores ampliado e âncoras reais de locação; Lacunas 1–5 marcadas como pesquisadas |
+| 1.3 | dez/2026 | **Projeto independente:** guardiões passam a ser personagens originais (Seu Sereno, Dona Varanda, Quintal e Tinta; Mestre Goma na oficina), com nome, traje, cores e origem próprios. Calu ganha novo figurino. Ep. 1 passa a se chamar "A Cidade Desperta" |
 
 -----
 
-*Documento vivo. Versão 1.2 — junho/2026. Toda alteração de lore deve ser registrada aqui antes de entrar em produção.*
+*Documento vivo. Versão 1.3 — dezembro/2026. Toda alteração de lore deve ser registrada aqui antes de entrar em produção.*

@@ -25,11 +25,11 @@ producao/
   prompts/
     master-style-prompt.md         Trava 1 — DNA visual (PT + EN)
     templates.md                   Templates de keyframe, animação e cenário
-    personagens/                   Prompts canônicos: Calu, Tico+Chico, Homem da Meia-Noite
+    personagens/                   Prompts canônicos: Calu, Tico+Chico, Seu Sereno
   testes-estilo/
     protocolo-semana2.md           Protocolo de teste de estilo + travas de modelo
   parcerias/
-    kit-conversa-thales.md         Kit da conversa de escuta com os guardiões
+    minuta-liberacao-parcial.md    Modelo de autorização de referência visual (a obter)
   episodios/
     ep00-mvp/                      MVP de 90s: roteiro + decupagem completos (12 planos)
   checklist-qc.md                  Gate de qualidade antes de publicar
@@ -55,18 +55,18 @@ O framework [ECC](https://github.com/affaan-m/ECC) (MIT, de Affaan Mustafa) est�
 - **Licença/atribuição:** `.claude/ECC-LICENSE` (MIT). Documentação do framework em `.claude/README.md`.
 - **Atualizar o ECC:** reinstalar com o instalador oficial — `node <clone-do-ECC>/scripts/install-apply.js --target claude-project --profile full` a partir da raiz do projeto.
 
-## Estado atual (jun/2026)
+## Estado atual (dez/2026)
 
 | Etapa | Status |
 |---|---|
 | Camada 1 — Base de conhecimento | ✅ Pronta (docs 00–05 + 5 relatórios de pesquisa em `docs/pesquisa/`) |
-| Lacunas de pesquisa da Bíblia | ✅ 1–5 pesquisadas (Bíblia v1.2); ⏳ 6 (infância) depende da conversa de escuta |
+| Lacunas de pesquisa da Bíblia | ✅ 1–5 pesquisadas (Bíblia v1.2); ⏳ 6 (infância) depende das conversas de escuta |
 | Camada 2 — Planejamento do MVP | ✅ Roteiro + decupagem do ep00 prontos |
 | Semana 1 — Moodboard Mestre | 🔶 Referências CC coletadas (22 imagens + mapa estético no Doc 05); faltam fotos próprias 35mm |
 | Semana 2 — Testes de estilo + travas de modelo | 🔶 Protocolo pronto em `producao/testes-estilo/`; falta executar e travar |
 | Semana 3 — Character sheets + Soul IDs | ⬜ Prompts prontos em `producao/prompts/personagens/` |
 | Semana 4 — Produção do ep00 | ⬜ Decupagem pronta em `producao/episodios/ep00-mvp/` |
-| Conversa de escuta (Thales/Luiz Adolfo) | ⬜ Marcar — perguntas no Doc 03, seção 4 |
+| Conversas de escuta com moradores antigos e mestres | ⬜ Marcar — perguntas em `producao/pesquisa-campo/guia-tarde-olinda.md` |
 
 ## Como usar (ciclo de produção)
 
@@ -77,6 +77,6 @@ O framework [ECC](https://github.com/affaan-m/ECC) (MIT, de Affaan Mustafa) est�
 
 ## Princípios inegociáveis
 
-- A IA resolve **produção**, não **relevância** — o diferencial é a cultura viva e o acesso aos guardiões da tradição.
+- A IA resolve **produção**, não **relevância** — o diferencial é a cultura viva e a escuta de quem vive a cidade.
 - Cultura **descoberta, nunca explicada** — criança assiste aventura, não aula.
 - Nada é publicado fora do style guide ou sem o gate cultural.

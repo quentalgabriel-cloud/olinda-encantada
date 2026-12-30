@@ -18,7 +18,8 @@
 - [ ] **Domicílio em PE ≥ 1 ano** comprovado (proponente + equipe básica) — arquivar 1 comprovante de ~1 ano atrás + 1 atual
 - [ ] Perfil completo no **Mapa Cultural PE**
 - [ ] **≥ 60% da equipe** domiciliada em PE
-- [ ] **Cartas de anuência** dos blocos citados (Homem da Meia-Noite / Calunguinha) — ver `producao/parcerias/`
+- [ ] **Cartas de anuência** da equipe, dos mestres consultores e das escolas parceiras
+- [ ] Se usar a Versão B de Seu Sereno: **liberação assinada** (`producao/parcerias/minuta-liberacao-parcial.md`)
 - [ ] Decidir PF vs. MEI (PF já elegível; MEI facilita NF da execução)
 
 -----
@@ -30,7 +31,7 @@
 **Público:** crianças de 6 a 10 anos (e famílias)
 **Logline:** *Um grupo de crianças protege as memórias vivas de uma cidade mágica inspirada no patrimônio cultural de Olinda.*
 
-**Sinopse (1 parágrafo):** Quando o Relógio das Ladeiras para de funcionar, uma névoa chamada Esquecimento começa a apagar as memórias de Olinda — suas músicas, suas histórias, seus bonecos gigantes. Calu, um menino de 10 anos, descobre que à meia-noite a cidade revela uma segunda Olinda, encantada e viva, onde os bonecos gigantes são guardiões sábios. Com a turminha — Nina, Beni, Lia e Tico —, cada um com um dom inspirado numa tradição (azulejo, frevo, ciranda, mamulengo), ele precisa restaurar o Relógio antes que a cidade esqueça quem é. **Pergunta-motor:** "Qual memória precisa ser salva hoje?"
+**Sinopse (1 parágrafo):** Quando o Relógio das Ladeiras para de funcionar, uma névoa chamada Esquecimento começa a apagar as memórias de Olinda — suas músicas, suas histórias, seus bonecos gigantes. Calu, um menino de 10 anos, descobre que, quando o último lampião se acende, a cidade revela uma segunda Olinda, encantada e viva, onde os bonecos gigantes são guardiões sábios. Com a turminha — Nina, Beni, Lia e Tico —, cada um com um dom inspirado numa tradição (azulejo, frevo, ciranda, mamulengo), ele precisa restaurar o Relógio antes que a cidade esqueça quem é. **Pergunta-motor:** "Qual memória precisa ser salva hoje?"
 
 **Tema central:** MEMÓRIA (não carnaval). **Regra de ouro do universo:** cultura gera magia.
 
@@ -42,20 +43,20 @@
 - **Patrimônio vivo como matéria-prima:** o universo nasce de pesquisa documentada do patrimônio de Olinda — bonecos gigantes (Patrimônio Vivo de PE), frevo (Patrimônio da Humanidade/UNESCO), maracatu, ciranda, mamulengo, mitologia oral (ver dossiê em `docs/pesquisa/`).
 - **Modelo comprovado:** Coco, Encanto, O Show da Luna — cultura local vira aventura universal e exporta. (Benchmarks em `docs/pesquisa/05`.)
 - **Inovação de produção:** pipeline assistido por IA com direção, roteiro, música e validação cultural humanas — reduz o custo de um piloto de animação de centenas de milhares para um experimento viável, sem abrir mão de autoria.
-- **Legitimação comunitária:** desenvolvido com escuta e validação de pessoas ligadas à tradição (bloco Homem da Meia-Noite / Calunguinha) e mestres da cultura popular (ver estratégia em `docs/pesquisa/03`).
+- **Legitimação comunitária:** desenvolvido com escuta de moradores de Olinda e consultoria remunerada de mestres da cultura popular (ver estratégia em `docs/pesquisa/03`).
 - **Diferencial inimitável:** vivência local + acesso à memória viva que não está na internet. *Isso é o que nenhuma IA fabrica.*
 
 -----
 
 ## 3. OBJETIVOS
 - **Geral:** produzir o piloto da Temporada 1 ("O Relógio das Ladeiras") e estabelecer o universo Olinda Encantada como IP audiovisual pernambucano.
-- **Específicos:** (a) produzir **5** episódios de ~4 min (lista abaixo); (b) gerar trabalho para equipe criativa local (dubladores, compositor pernambucano, consultores culturais); (c) consolidar parceria com os blocos; (d) distribuir em canal próprio + cortes verticais; (e) deixar o pipeline replicável para temporadas futuras.
+- **Específicos:** (a) produzir **5** episódios de ~4 min (lista abaixo); (b) gerar trabalho para equipe criativa local (dubladores, compositor pernambucano, consultores culturais); (c) consolidar parceria com mestres e escolas públicas de Olinda; (d) distribuir em canal próprio + cortes verticais; (e) deixar o pipeline replicável para temporadas futuras.
 
 **Episódios propostos** — arco completo do Relógio das Ladeiras, condensado dos 13 da Bíblia (seção 8):
 
 | # | Título | Nº na Bíblia | Função no arco |
 |---|---|---|---|
-| 1 | A Meia-Noite Desperta | 1 | O Relógio para e Calu descobre a Olinda encantada |
+| 1 | A Cidade Desperta | 1 | O Relógio para e Calu descobre a Olinda encantada |
 | 2 | O Frevo Perdido | 3 | Primeira memória salva; destaque da trilha original |
 | 3 | O Segredo da Oficina | 5 | Origem dos bonecos; homenagem aos bonequeiros |
 | 4 | O Roubo das Memórias | 10 | Os Apagadores atacam; ponto baixo |
@@ -84,7 +85,7 @@
 | Função | Nome | Domicílio PE | Mini-currículo |
 |---|---|---|---|
 | Direção/roteiro/produção | Gabriel Quental | [COMPROVAR] | [PREENCHER] |
-| Consultoria cultural | [PREENCHER — bloco HMN / mestres] | sim | [PREENCHER] |
+| Consultoria cultural | [PREENCHER — mestres de cultura popular] | sim | [PREENCHER] |
 | Trilha original | Flávio Ferrari — **a confirmar** | [CONFIRMAR] | [PREENCHER] |
 | Vozes/dublagem | [PREENCHER — elenco local] | sim | [PREENCHER] |
 > Garantir ≥ 60% domiciliada em PE. Anexar comprovantes e portfólios.
@@ -126,7 +127,7 @@
 ## 9. DISTRIBUIÇÃO E SUSTENTABILIDADE
 - Canal próprio no YouTube (feito para crianças/COPPA) + cortes verticais (Shorts/Reels/TikTok).
 - Exibições gratuitas (contrapartida) em escolas de Olinda.
-- Sustentabilidade pós-edital: licenciamento, produtos, parceria com a economia dos blocos, e captação subsequente (FSA/streaming) com audiência comprovada — funil em `docs/03` e `docs/pesquisa/04`.
+- Sustentabilidade pós-edital: licenciamento, produtos, e captação subsequente (FSA/streaming) com audiência comprovada — funil em `docs/03` e `docs/pesquisa/04`.
 
 -----
 
@@ -134,7 +135,7 @@
 - [ ] Bíblia do Universo (`docs/01`) — resumo executivo
 - [ ] Roteiro do piloto + decupagem (`producao/episodios/`)
 - [ ] Moodboard + frames de teste de estilo (Semana 2)
-- [ ] Cartas de anuência dos blocos
+- [ ] Cartas de anuência dos mestres e das escolas
 - [ ] Portfólios e comprovantes de domicílio da equipe
 - [ ] Dados de audiência da Fase 1 (se já houver canal no ar) — fortalece a defesa oral
 

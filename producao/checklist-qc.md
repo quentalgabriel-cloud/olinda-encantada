@@ -19,7 +19,9 @@ Se qualquer resposta for "não" → revisar antes de seguir.
 
 ## 3. Diretrizes culturais e legais (Bíblia, seção 9)
 
-- [ ] Nenhum nome/marca registrada de bloco usado sem autorização?
+- [ ] Nenhum nome, boneco, traje, cor, símbolo ou hino de bloco na obra, no título, nas tags e na divulgação, salvo elemento visual liberado por escrito?
+- [ ] Seu Sereno: Versão A, ou Versão B com liberação assinada e arquivada?
+- [ ] Teste de originalidade (Versão A): alguém de Olinda olha o guardião e NÃO o identifica como um boneco de bloco real?
 - [ ] Religiosidade afro-brasileira tratada com respeito (cor e natureza, nunca caricatura)?
 - [ ] Nenhuma pessoa real retratada como personagem?
 - [ ] Música 100% original ou licenciada/domínio público?
@@ -35,4 +37,4 @@ Se qualquer resposta for "não" → revisar antes de seguir.
 
 - [ ] Marcado como "feito para crianças" (COPPA) no YouTube?
 - [ ] Cortes verticais gerados (Shorts/Reels/TikTok)?
-- [ ] Enviado para Thales/Luiz Adolfo ANTES de publicar (episódios com os guardiões)?
+- [ ] Revisado por um consultor cultural independente (episódios com tradições específicas)?
