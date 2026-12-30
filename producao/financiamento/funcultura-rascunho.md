@@ -8,6 +8,8 @@
 > **(A)** a série, em *Obra Seriada de Curta Duração* (teto da categoria ~R$ 200 mil; teto PF/MEI R$ 250 mil);
 > **(B)** o desenvolvimento de IP, em *Desenvolvimento de Produtos para TV* (~R$ 330 mil), se a estrutura PJ permitir.
 > Este rascunho cobre a proposta **(A)**, a mais acionável como PF/MEI.
+>
+> **Revisão de 30/12/2026 (v0.2):** episódios, contrapartida, orçamento e cronograma preenchidos como **PROPOSTA** a validar pela direção. O edital 2026/2027 não foi localizado, e o PDF do ciclo anterior saiu do endereço antigo; duração mínima, acessibilidade, limites por rubrica e regras sobre uso de IA precisam ser conferidos no texto oficial.
 
 -----
 
@@ -24,7 +26,7 @@
 ## 1. TÍTULO E SINOPSE
 
 **Título:** Olinda Encantada
-**Formato:** série de animação infantil — micro-episódios (formato núcleo 2–4 min; piloto da temporada conforme categoria do edital)
+**Formato:** série de animação infantil em micro-episódios — **5 episódios de ~4 min (~20 min no total)** — PROPOSTA, ajustar à duração exigida na categoria
 **Público:** crianças de 6 a 10 anos (e famílias)
 **Logline:** *Um grupo de crianças protege as memórias vivas de uma cidade mágica inspirada no patrimônio cultural de Olinda.*
 
@@ -47,13 +49,24 @@
 
 ## 3. OBJETIVOS
 - **Geral:** produzir o piloto da Temporada 1 ("O Relógio das Ladeiras") e estabelecer o universo Olinda Encantada como IP audiovisual pernambucano.
-- **Específicos:** (a) produzir **[N]** episódios **[PREENCHER conforme categoria]**; (b) gerar trabalho para equipe criativa local (dubladores, compositor pernambucano, consultores culturais); (c) consolidar parceria com os blocos; (d) distribuir em canal próprio + cortes verticais; (e) deixar o pipeline replicável para temporadas futuras.
+- **Específicos:** (a) produzir **5** episódios de ~4 min (lista abaixo); (b) gerar trabalho para equipe criativa local (dubladores, compositor pernambucano, consultores culturais); (c) consolidar parceria com os blocos; (d) distribuir em canal próprio + cortes verticais; (e) deixar o pipeline replicável para temporadas futuras.
+
+**Episódios propostos** — arco completo do Relógio das Ladeiras, condensado dos 13 da Bíblia (seção 8):
+
+| # | Título | Nº na Bíblia | Função no arco |
+|---|---|---|---|
+| 1 | A Meia-Noite Desperta | 1 | O Relógio para e Calu descobre a Olinda encantada |
+| 2 | O Frevo Perdido | 3 | Primeira memória salva; destaque da trilha original |
+| 3 | O Segredo da Oficina | 5 | Origem dos bonecos; homenagem aos bonequeiros |
+| 4 | O Roubo das Memórias | 10 | Os Apagadores atacam; ponto baixo |
+| 5 | Quando Olinda Sonha | 13 | As crianças da cidade ajudam a restaurar o Relógio |
 
 -----
 
 ## 4. RELEVÂNCIA CULTURAL E IMPACTO
 - Difusão do patrimônio imaterial de Olinda para novas gerações, em linguagem contemporânea.
-- Contrapartida social: **[PREENCHER]** (ex.: exibições gratuitas em escolas de Olinda, oficina de frevo/boneco com crianças, material pedagógico aberto).
+- Contrapartida social (PROPOSTA): 5 exibições gratuitas com conversa em escolas públicas de Olinda; 2 oficinas de boneco/frevo para crianças, conduzidas por mestres locais remunerados; 1 caderno de atividades em PDF, gratuito.
+- Acessibilidade (PROPOSTA): Libras, legendas para surdos e ensurdecidos (LSE) e audiodescrição nos 5 episódios.
 - Cadeia produtiva local: músicos, dubladores, artesãos-consultores, mestres.
 - Alinhamento com diretrizes éticas do projeto: cultura descoberta nunca explicada; consulta a mestres; respeito à religiosidade afro-brasileira (Bíblia, seção 9).
 
@@ -70,28 +83,32 @@
 ## 6. EQUIPE
 | Função | Nome | Domicílio PE | Mini-currículo |
 |---|---|---|---|
-| Direção/roteiro/produção | [PREENCHER] | sim | [PREENCHER] |
+| Direção/roteiro/produção | Gabriel Quental | [COMPROVAR] | [PREENCHER] |
 | Consultoria cultural | [PREENCHER — bloco HMN / mestres] | sim | [PREENCHER] |
-| Trilha original | [PREENCHER — compositor PE] | sim | [PREENCHER] |
+| Trilha original | Flávio Ferrari — **a confirmar** | [CONFIRMAR] | [PREENCHER] |
 | Vozes/dublagem | [PREENCHER — elenco local] | sim | [PREENCHER] |
 > Garantir ≥ 60% domiciliada em PE. Anexar comprovantes e portfólios.
 
 -----
 
 ## 7. ORÇAMENTO (Ficha Técnica-Financeira — esboço)
-> Teto PF/MEI: R$ 250 mil. Ajustar à planilha oficial do edital.
+> **Total proposto: R$ 200 mil**, o teto da categoria no ciclo 2025/2026 (o teto de R$ 250 mil é o limite geral por proponente PF/MEI). São **estimativas para negociação, não cotações**: validar com cada profissional, prever tributos e ajustar à planilha oficial.
 
-| Rubrica | Estimativa (R$) | Obs. |
+| Rubrica | Estimativa (R$) | Memória de cálculo |
 |---|---|---|
-| Roteiro e desenvolvimento | [PREENCHER] | |
-| Ferramentas de IA (imagem/vídeo/voz) | [PREENCHER] | base ~R$ 250–850/mês × meses (`docs/02`) |
-| Trilha original (compositor PE) | [PREENCHER] | item de autenticidade/edital |
-| Dublagem (elenco local) | [PREENCHER] | |
-| Edição/finalização | [PREENCHER] | |
-| Consultoria cultural (cachês mestres) | [PREENCHER] | contrapartida ética |
-| Direção/produção | [PREENCHER] | |
-| Custos administrativos/contábeis | [PREENCHER] | |
-| **TOTAL** | **[≤ 250.000]** | |
+| Direção e produção | 36.000 | 12 meses × R$ 3.000 |
+| Roteiro e desenvolvimento | 20.000 | 5 × R$ 4.000 |
+| Direção de arte e consistência visual | 20.000 | 5 × R$ 4.000; personagens, cenários e curadoria humana |
+| Trilha original e desenho de som | 20.000 | 5 × R$ 3.000 + R$ 5.000 do tema de abertura |
+| Dublagem (elenco local) | 20.000 | 5 × R$ 4.000; elenco, direção de voz e estúdio |
+| Edição e finalização | 20.000 | 5 × R$ 4.000 |
+| Consultoria cultural (cachês de mestres) | 16.000 | 4 × R$ 4.000 |
+| Ferramentas de IA (imagem/vídeo/voz) | 12.000 | 12 meses × R$ 1.000 |
+| Acessibilidade | 10.000 | 5 × R$ 2.000; Libras, LSE e audiodescrição |
+| Contrapartida social | 10.000 | 5 exibições, 2 oficinas e caderno |
+| Lançamento e divulgação | 8.000 | verba global |
+| Administração, contabilidade e jurídico | 8.000 | verba global |
+| **TOTAL** | **200.000** | |
 
 -----
 
@@ -99,9 +116,9 @@
 | Mês | Etapa |
 |---|---|
 | 1–2 | Pré-produção: travar style guide v1.0, character sheets, cenários-base, elenco e compositor |
-| 3–8 | Produção dos episódios (pipeline `docs/02`) |
+| 3–8 | Produção dos 5 episódios, cerca de 1 por mês, com 1 mês de folga (pipeline `docs/02`) |
 | 6–10 | Trilha original + dublagem + montagem |
-| 9–11 | QC cultural (consulta aos mestres) + ajustes |
+| 9–11 | QC cultural (consulta aos mestres) + acessibilidade + ajustes |
 | 11–12 | Lançamento, cortes verticais, exibições-contrapartida, prestação de contas |
 
 -----
@@ -123,4 +140,4 @@
 
 -----
 
-*Documento vivo — junho/2026. Releitura obrigatória do edital oficial do ciclo 2026/2027 no dia do lançamento; este rascunho acelera, não substitui, a adequação às regras vigentes.*
+*Documento vivo — v0.2, dezembro/2026. Releitura obrigatória do edital oficial do ciclo 2026/2027 no dia do lançamento; este rascunho acelera, não substitui, a adequação às regras vigentes.*
