@@ -34,7 +34,7 @@ O ponto forte do vídeo é genuíno: **a orquestração inteira aconteceu numa �
 
 | Ferramenta MCP | Uso no nosso pipeline |
 |---|---|
-| **Soul Character Training** | Treinar identidade fixa de cada personagem (Calu, Tico, Homem da Meia-Noite) a partir das folhas-modelo → consistência entre episódios (Trava 2) |
+| **Soul Character Training** | Treinar identidade fixa de cada personagem (Calu, Tico, Seu Sereno) a partir das folhas-modelo → consistência entre episódios (Trava 2) |
 | **Cinematic Image-to-Video** | Animar keyframes com movimentos de câmera predefinidos (passo 4 do workflow) |
 | **Video Analyzer** | Analisar referências (ex.: clipes de animações que admiramos) para informar gerações |
 | **Viral Clip Generator** | Cortes verticais para Shorts/Reels/TikTok (passo 9) |
@@ -81,7 +81,7 @@ Isso refina a Trava 2 do Doc 02: a folha-modelo não é só referência visual �
 
 1. **Não prometer "tudo numa conversa" no nosso processo real.** A montagem final (edição, mix, legendas) continua humana e é onde nasce o acabamento profissional. O MCP elimina o vaivém entre 10 ferramentas — não elimina o editor.
 2. **Não pular a curadoria.** No vídeo, o criador escolhe 1 entre 4 a cada etapa. Essa escolha humana É o direcionamento criativo. Geração sem gate de seleção produz inconsistência.
-3. **Não herdar a tese "agora é fácil".** Já está no Doc 03 (risco nº 1): a IA barateou execução, não relevância. O vídeo é prova de capacidade técnica; o nosso diferencial continua sendo a cultura viva de Olinda e o acesso a Luiz Adolfo/Thales.
+3. **Não herdar a tese "agora é fácil".** Já está no Doc 03 (risco nº 1): a IA barateou execução, não relevância. O vídeo é prova de capacidade técnica; o nosso diferencial continua sendo a cultura viva de Olinda e a escuta de moradores e mestres.
 
 -----
 

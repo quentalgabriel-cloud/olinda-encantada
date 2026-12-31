@@ -91,7 +91,7 @@ Preencher após a bateria de testes da Semana 2 e **não mudar até o fim da tem
 
 - [ ] **Semana 1:** Moodboard Mestre → fotos reais de Olinda em `assets/moodboard/`
 - [ ] **Semana 2:** conectar MCP, rodar protocolo de teste de estilo, preencher a tabela de travas (seção 3)
-- [ ] **Semana 3:** gerar folhas-modelo de Calu, Tico+Chico e Homem da Meia-Noite (prompts em `producao/prompts/personagens/`) → treinar Soul ID de cada um → cenário-base da ladeira
+- [ ] **Semana 3:** gerar folhas-modelo de Calu, Tico+Chico e Seu Sereno (prompts em `producao/prompts/personagens/`) → treinar Soul ID de cada um → cenário-base da ladeira
 - [ ] **Semana 4:** produzir o ep00 MVP (`producao/episodios/ep00-mvp/` — roteiro e decupagem já prontos neste repo)
 
 -----

@@ -138,9 +138,9 @@ Para CADA personagem, gerar uma vez e congelar:
 
 ```
 CALU: menino brasileiro de pele parda, 10 anos, cabelo crespo curto
-preto, olhos castanhos grandes, sorriso travesso. Veste camisa verde
-e branca (homenagem ao Homem da Meia-Noite), bermuda azul, tênis
-vermelho, mini-cartola pendurada nas costas. Proporção: cabeça grande
+preto, olhos castanhos grandes, sorriso travesso. Veste camisa
+amarela com gola azul, bermuda azul, tênis vermelho e uma lanterninha
+de lata pendurada no pescoço. Proporção: cabeça grande
 estilo boneco de Olinda. [+ Master Style Prompt]
 ```
 
@@ -242,8 +242,8 @@ Um piloto que custaria centenas de milhares de reais em animação tradicional v
 
 1. **Semana 1 — Moodboard Mestre de Olinda** (Grupos A–E do material: referências obrigatórias, cenários, cultura, artesanato, cores). Fotografar Olinda real (você tem a 35mm e a cidade do lado — vantagem injusta).
 1. **Semana 2 — Master Style Prompt + testes de estilo.** Gerar o mesmo frame-teste em 3–4 geradores; escolher e travar.
-1. **Semana 3 — Character sheets** de Calu + Tico/Chico + Homem da Meia-Noite (os 3 do MVP). Cenário-base: uma ladeira icônica.
-1. **Semana 4 — MVP narrativo:** vídeo de 60–120s — *“E se o Calunguinha descobrisse que os bonecos gigantes ganham vida à noite nas ladeiras de Olinda?”* (specs no Documento 03).
+1. **Semana 3 — Character sheets** de Calu + Tico/Chico + Seu Sereno (os 3 do MVP). Cenário-base: uma ladeira icônica.
+1. **Semana 4 — MVP narrativo:** vídeo de 60–120s — *“E se um menino descobrisse que os bonecos gigantes ganham vida à noite nas ladeiras de Olinda?”* (specs no Documento 03).
 
 -----
 

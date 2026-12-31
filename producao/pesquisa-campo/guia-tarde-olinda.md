@@ -33,9 +33,10 @@ Doc 05 identificou: não existe em banco livre foto de ladeira de Olinda à noit
 - [ ] **Entradas/laterais de igrejas** onde a lenda põe os túneis (Graça, Rosário) — sem invadir, só o registro do "onde dizem que fica".
 - [ ] **Ruínas do Senado** (o prédio que esqueceu o que foi).
 
-### Bloco D — A casa do Homem da Meia-Noite
-- [ ] **Rua do Bonsucesso** e a sede do bloco (origem do causo "passava à meia-noite" — Pesquisa 01/02).
-- [ ] Se acessível e autorizado: o **calunga real** de perto — fraque **verde e branco**, cartola, proporção da cabeça (referência canônica do Guardião Supremo). *Pedir permissão.*
+### Bloco D — A luz da noite (referência de Seu Sereno)
+- [ ] **Lampiões e luminárias antigas** de perto: ferro, vidro, suporte na parede.
+- [ ] **Chapéus de palha, capotes, varas e ferramentas de ofício** no Mercado da Ribeira e no Eufrásio Barbosa.
+- [ ] Mostradores de **relógio antigo** em igrejas e prédios (Relógio das Ladeiras).
 
 ### Bloco E — Texturas e cor (alimenta o Master Style Prompt)
 - [ ] Paredes coloniais: catálogo de **cores reais** (azul-azulejo, amarelo-casario, vermelho-bloco, verde-portas) — fotografar amostras chapadas.
@@ -64,16 +65,17 @@ Levar caderno + gravador (pedir permissão para gravar). Onde a fonte for pessoa
 
 ### Casa/Embaixada dos Bonecos Gigantes — Alto da Sé (Sílvio Botelho e equipe)
 *Pesquisa 02 — catálogo e oficina.*
-- [ ] Figurino canônico da **Menina da Tarde** (troca de roupa anual) e do **Menino da Tarde**; autoria confirmada.
-- [ ] Os **bonecos esquecidos de Julião** (Barba Papa, Geni, O Guarda, Garoto do Amaro Branco, Carlitos, "o Filho do Homem da Meia-Noite") — histórias e fotos.
+- [ ] Os **bonecos esquecidos de Julião** (Barba Papa, Geni, O Guarda, Garoto do Amaro Branco, Carlitos) — histórias e fotos.
 - [ ] Nome civil do artista **"Camarão"** e a sucessão da oficina.
-- [ ] As **miniaturas** que crianças carregam — como começou, o que significam (gancho de brinquedo + Calunguinha).
+- [ ] As **miniaturas** que crianças carregam — como começou, o que significam (gancho de brinquedo).
 
-### Bloco Homem da Meia-Noite / Bonsucesso (Thales & Luiz Adolfo)
-*Lacuna 6 — kit completo em `producao/parcerias/kit-conversa-thales.md`.*
-- [ ] Decisão de design: o HMN da série usa o **fraque verde e branco** real?
-- [ ] Causos de aparição ("conheço quem viu" — Rua do Bonsucesso, cemitério, Largo do Rosário).
-- [ ] Origem do nome no **detetive que saía do relógio** — confirmar/expandir (ancora o Relógio das Ladeiras).
+### Moradores antigos (Lacuna 6 — infância olindense)
+*Escutar, sem pitch. Pedir permissão para gravar.*
+- [ ] Do que você brincava nas ladeiras quando era criança?
+- [ ] Que história te contavam para você ficar em casa à noite?
+- [ ] Como era a rua antes da luz elétrica, ou o que seus avós contavam disso?
+- [ ] Qual som, cheiro ou comida é a sua infância em Olinda?
+- [ ] O que as crianças de hoje deveriam saber sobre a cidade?
 
 ### Guias do Sítio Histórico / moradores antigos
 *Pesquisa 01/03 — patrimônio subterrâneo e bicas.*

@@ -29,7 +29,7 @@
 4. **Mônica Toy valida o micro-formato:** 30s–1min, sem diálogo, foi o que deu à MSP sua maior audiência digital — e viaja sem dublagem. Reforça a regra do Doc 02 de evitar diálogo em close: **ação visual > fala** também é estratégia de exportação.
 5. **Diário de Mika prova o micro-episódio narrativo** (2–5 min) como formato viável de série com arco e personagens — exatamente nosso formato núcleo. Diferença: Mika é cotidiano universal; nós temos mundo encantado + cultura viva (diferencial e risco: nicho mais específico).
 6. **Coletâneas são motor de watch time:** todos republicam o catálogo em compilados de 30–60 min (TV de criança = YouTube em loop). Planejar desde já: a cada 5–6 micro-episódios, uma coletânea.
-7. **Validação pedagógica gera confiança dos pais:** Luccas Neto reposicionou a marca com psicólogos e pedagogos aprovando conteúdo. Nossa versão disso: **revisão cultural pelos mestres (Luiz Adolfo/Thales) + diretrizes da Bíblia** — selo de autenticidade que vira argumento para pais E editais.
+7. **Validação pedagógica gera confiança dos pais:** Luccas Neto reposicionou a marca com psicólogos e pedagogos aprovando conteúdo. Nossa versão disso: **revisão cultural por mestres consultores + diretrizes da Bíblia** — selo de autenticidade que vira argumento para pais E editais.
 
 -----
 
@@ -45,8 +45,8 @@
 ### As 5 lições práticas
 
 1. **Emoção universal primeiro, cultura como cenário vivo.** Coco é sobre família e memória; Encanto sobre expectativas familiares; Luna sobre curiosidade. A criança de Lisboa precisa amar Calu pelo medo/coragem/amizade — Olinda vem de carona. (É exatamente o critério de sucesso do MVP no Doc 03: emocionar a criança de Olinda E a de Curitiba/Lisboa.)
-2. **Consultores culturais desde o roteiro, não na revisão final.** Pixar errou antes de acertar (tentou registrar "Día de los Muertos" como marca e recuou sob protesto). Tradução para nós: a conversa de escuta com Luiz Adolfo e Thales ANTES de fechar o lore não é cortesia — é o que separa homenagem de apropriação. Documentar essa participação vira ativo de pitch.
-3. **Especificidade gera universalidade — generalização gera ruído.** Coco é Santa Cecilia, não "América Latina"; Jorel é um quintal brasileiro específico. Nosso equivalente: Alto da Sé, Quatro Cantos, o Homem da Meia-Noite — nunca "uma cidade colonial genérica do Nordeste".
+2. **Consultores culturais desde o roteiro, não na revisão final.** Pixar errou antes de acertar (tentou registrar "Día de los Muertos" como marca e recuou sob protesto). Tradução para nós: a escuta de moradores e mestres ANTES de fechar o lore não é cortesia — é o que separa homenagem de apropriação. Documentar essa participação vira ativo de pitch.
+3. **Especificidade gera universalidade — generalização gera ruído.** Coco é Santa Cecilia, não "América Latina"; Jorel é um quintal brasileiro específico. Nosso equivalente: Alto da Sé, Quatro Cantos, os lampiões das ladeiras — nunca "uma cidade colonial genérica do Nordeste".
 4. **O mundo encantado precisa de regras próprias (mitologia operável).** A terra dos mortos de Coco e a Casita de Encanto têm lógica interna que sustenta merchandising, sequências e parques. Nosso "bonecos ganham vida à noite" deve ter regras canônicas na Bíblia (quando, como, quem vê) — é isso que transforma premissa em universo.
 5. **A música carrega a cultura mais longe que o diálogo.** "Remember Me" e "We Don't Talk About Bruno" são os maiores vetores de exportação desses filmes. O frevo é nossa vantagem assimétrica: patrimônio vivo, com compositores reais a quilômetros de distância — música original pernambucana é produto, identidade e argumento de edital ao mesmo tempo.
 
@@ -108,7 +108,7 @@ Tradução: o risco não é a plataforma proibir IA — Toonstar e Critterz most
 O slop tem assinatura reconhecível: sem autor, sem lugar, sem consistência, volume industrial, zero curadoria. Nosso projeto é o **anti-slop por design** — e isso deve ser comunicado, não escondido:
 
 1. **Autoria nomeada e local:** criador identificado, de Olinda, com acesso à 35mm e à cidade real (moodboard proprietário — Doc 02, seção 8). Slop não tem CEP; nós temos ladeira.
-2. **Validação cultural documentada:** participação de Luiz Adolfo e Thales (Doc 03, seção 4) é o oposto estrutural do conteúdo gerado em massa — e deve aparecer nos créditos e na descrição do canal.
+2. **Validação cultural documentada:** participação de mestres consultores (Doc 03, seção 4) é o oposto estrutural do conteúdo gerado em massa — e deve aparecer nos créditos e na descrição do canal.
 3. **Consistência como prova de cuidado:** o sistema de 5 travas (Doc 02, seção 4) existe exatamente porque inconsistência visual é o tique nervoso do slop. Nada fora do style guide vai ao ar.
 4. **Cadência artesanal, não industrial:** 1 micro-episódio/2 semanas + 2 Shorts/semana (Doc 02) é ritmo de série autoral; canais de slop publicam dezenas de vídeos/dia. A própria cadência é sinal de qualidade para o algoritmo pós-jul/2025.
 5. **Humanos nos pontos de maior percepção de alma:** música com compositores pernambucanos e dubladores locais na Fase 2 (já previsto no Doc 02) — som é onde os pais detectam artificialidade primeiro; é o melhor lugar para investir o upgrade humano.

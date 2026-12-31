@@ -8,7 +8,7 @@
 
 ## GRUPO A — Bonecos Gigantes (referência obrigatória)
 
-### Fatos verificados (atualizar a Bíblia com isto)
+### Fatos verificados (contexto histórico — não usar como lore ou design)
 
 | Guardião | Criação | Criador | Notas verificadas |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Dimensões reais: até **4 m de altura, ~50 kg** — e existem **versões reduzi
 
 ### Imagens no repo (`assets/moodboard/referencias-cc/`)
 
-- `boneco_homem-meia-noite-e-mulher-do-dia.jpg` — **a referência nº 1 de character design**: miniaturas em madeira entalhada e pintada do casal; fraque verde/branco, cartola, bigode fino; vestido azul/amarelo. Extrair: silhueta, proporção cabeça/corpo, textura de madeira pintada, paleta canônica de cada guardião
+- `boneco_homem-meia-noite-*.jpg` — **NÃO usar como referência de geração nem de design** (boneco de bloco real; ver Bíblia, seção 9). Mantidas só como registro da pesquisa
 - `boneco_bonecoes-olinda.jpg`, `boneco_gigantes-ladeira.jpg` — gigantes em escala contra o casario (referência de proporção em cena)
 - `boneco_desfile-bonecos-2024-a/b.jpg` — 35º Desfile (2024): multidão + bonecos = energia de "procissão mágica" (ep. 4 da T1)
 - `boneco_boneco-caboclo-de-lanca.jpg` — crossover boneco gigante × maracatu
@@ -31,7 +31,7 @@ Dimensões reais: até **4 m de altura, ~50 kg** — e existem **versões reduzi
 1. **Silhueta**: cabeça enorme, corpo longo e rígido, braços soltos — a proporção que o Master Style Prompt já descreve
 2. **Textura**: papel machê com pincelada visível, madeira entalhada — o "feito à mão" deve sobreviver na animação
 3. **Rosto**: olhos grandes pintados, sobrancelhas marcantes, bochechas rosadas
-4. **Movimento real**: o gigante balança e gira no desfile — o despertar do HMN no MVP deve citar esse balanço característico
+4. **Movimento real**: o gigante balança e gira no desfile — o despertar de Seu Sereno no MVP pode usar esse balanço característico
 
 ### Fontes para aprofundar
 
@@ -110,14 +110,14 @@ Confirmação visual da paleta do Master Style Prompt + refinamentos:
 
 | Cor | Fonte real | Uso na série |
 |---|---|---|
-| Azul-azulejo | Azulejos portugueses, vestido da Mulher do Dia | Nina, memórias do passado |
-| Amarelo-casario | Fachadas coloniais, vestido da Mulher do Dia | Luz quente, acolhimento |
+| Azul-azulejo | Azulejos portugueses | Nina, memórias do passado |
+| Amarelo-casario | Fachadas coloniais | Luz quente, acolhimento |
 | Vermelho-bloco | Figurino de passista, portas | Energia, frevo, ação |
-| **Verde-bandeira + branco** | **Fraque do Homem da Meia-Noite / cores do bloco** | O HMN e a camisa do Calu (homenagem confirmada) |
+| **Índigo + âmbar** | Noite e luz de lampião | Seu Sereno |
 | Dourado/vinho profundo | Maracatu, lantejoulas | Solenidade, mistério, noite |
 | Céu de anoitecer (azul-cinza + ouro) | Foto da Misericórdia ao pôr do sol | A "hora encantada" — paleta-base do MVP |
 
-> **Ajuste sugerido no design do HMN:** a referência real mostra fraque **verde** com detalhes brancos (cores do bloco), não preto como está no prompt canônico. Decidir: manter preto (elegância "smoking") ou adotar verde/branco (fidelidade ao bloco — e conecta visualmente com a camisa do Calu). Levar para a conversa com os guardiões.
+> **Dez/2026:** os guardiões são personagens originais; a combinação verde e branco não é usada neles nem em Calu.
 
 -----
 
@@ -126,7 +126,7 @@ Confirmação visual da paleta do Master Style Prompt + refinamentos:
 1. **Ladeiras à noite com lampiões acesos** — a imagem-núcleo da série praticamente não existe em banco livre. É a vantagem proprietária
 2. Detalhes de azulejos antigos em close (dom da Nina)
 3. Becos, portas coloridas em série, texturas de parede descascada
-4. O percurso real do MVP: Rua do Bonsucesso (sede do HMN) → ladeiras → Alto da Sé, fotografado na "hora azul"
+4. O percurso real do MVP: ladeiras → Alto da Sé, fotografado na "hora azul"
 5. Interior de ateliê de bonequeiro (com autorização)
 6. Crianças reais brincando nas ladeiras (com autorização dos pais — referência de pose/energia, não de rosto)
 
@@ -135,7 +135,7 @@ Confirmação visual da paleta do Master Style Prompt + refinamentos:
 ## COMO USAR ESTE MOODBOARD NO PIPELINE
 
 1. **Semana 2 (testes de estilo):** anexar 3–5 imagens deste banco como referência visual nos testes de gerador, junto com o Master Style Prompt
-2. **Character sheets:** a miniatura do casal de gigantes é referência direta de proporção/textura para o HMN; o passista para o Beni; o mamulengo para o Chico
+2. **Character sheets:** Seu Sereno parte do prompt canônico próprio, sem foto de boneco de bloco; o passista para o Beni; o mamulengo para o Chico
 3. **Cenários-base:** as fotos de Alto da Sé/ladeiras são o ponto de partida dos prompts de locação ("in the style of, but enchanted night version")
 4. **Nunca** usar as fotos CC dentro do produto final — são referência de estilo (atribuições em `assets/moodboard/referencias-cc/ATRIBUICOES.md`)
 

@@ -44,8 +44,8 @@ Valida: apelo do personagem + ladeira noturna + paleta.
 ```
 [MASTER STYLE PROMPT v0.1 - EN]
 CALU: Brazilian boy with brown skin, 10 years old, short curly black
-hair, big brown eyes, mischievous smile. Wears green and white shirt,
-blue shorts, red sneakers, a mini top hat hanging on his back.
+hair, big brown eyes, mischievous smile. Wears a yellow shirt with a
+blue collar, blue shorts, red sneakers, a small tin lantern around his neck.
 Proportions: large head in the style of Olinda giant puppets.
 Scene: Calu stands alone in the middle of a steep cobblestone street
 at night, looking up amazed at something off-screen. Colonial houses
@@ -59,9 +59,10 @@ Valida: o desafio estético central — um boneco gigante vivo que é majestoso 
 
 ```
 [MASTER STYLE PROMPT v0.1 - EN]
-THE MIDNIGHT MAN (Homem da Meia-Noite): a living giant carnival puppet,
-4 meters tall, elegant and wise. Papier-mâché head with kind painted
-eyes, warm gentle smile, black top hat, green and white formal tailcoat.
+SEU SERENO: a living giant puppet, 4 meters tall, an old lamplighter.
+Round papier-mâché head, kind amber eyes, short curly silver beard, warm
+smile, wide-brimmed straw hat with fireflies, long indigo raincoat with
+stars and tile pattern, mustard scarf, long wooden pole with a small flame.
 Scene: he leans down slightly toward the camera in a narrow colonial
 street at night, moonlight behind him, as if greeting a child. His
 expression is warm, grandfatherly, mysterious but NEVER scary.
@@ -85,7 +86,7 @@ wide shot. Emotion: the city is dreaming.
 ### Rodada 2 — Teste de consistência (só com os 2 finalistas)
 
 1. Da melhor geração do Teste A, extrair a imagem de Calu como referência.
-2. Gerar 4 novas cenas com Calu via character reference: correndo, rindo de perto, de costas olhando a lua, ao lado do Homem da Meia-Noite.
+2. Gerar 4 novas cenas com Calu via character reference: correndo, rindo de perto, de costas olhando a lua, ao lado de Seu Sereno.
 3. **Pergunta única: é a MESMA criança nas 4 imagens?** Se não, o gerador está eliminado, por melhor que seja o frame isolado.
 
 ## 4. Rubrica de avaliação

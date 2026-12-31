@@ -6,9 +6,9 @@
 
 ```
 CALU: 10-year-old Brazilian boy, brown skin, short curly black hair,
-big brown eyes, mischievous smile. Wears a green-and-white shirt
-(homage to the Homem da Meia-Noite giant puppet), blue shorts, red
-sneakers, a tiny top hat hanging on his back. Proportions: oversized
+big brown eyes, mischievous smile. Wears a yellow shirt with a blue
+collar, blue shorts, red sneakers, and a small tin lantern hanging
+around his neck. Proportions: oversized
 head in the style of Olinda giant puppets.
 ```
 
@@ -16,9 +16,9 @@ head in the style of Olinda giant puppets.
 
 ```
 CALU: menino brasileiro de pele parda, 10 anos, cabelo crespo curto
-preto, olhos castanhos grandes, sorriso travesso. Veste camisa verde
-e branca (homenagem ao Homem da Meia-Noite), bermuda azul, tênis
-vermelho, mini-cartola pendurada nas costas. Proporção: cabeça grande
+preto, olhos castanhos grandes, sorriso travesso. Veste camisa
+amarela com gola azul, bermuda azul, tênis vermelho e uma lanterninha
+de lata pendurada no pescoço. Proporção: cabeça grande
 estilo boneco de Olinda.
 ```
 

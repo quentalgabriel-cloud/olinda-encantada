@@ -2,7 +2,7 @@
 
 > 12 planos, ~90s. Regra: 1 plano = 1 ação. Cada plano = keyframe (imagem) → image-to-video (5–10s).
 > Todos os prompts de keyframe pressupõem: **[Master Style Prompt] + Soul ID / prompt canônico dos personagens em cena + cenário-base como referência**.
-> Assets pré-requisito: sheets de Calu, Tico+Chico, Homem da Meia-Noite; cenários-base "Ladeira encantada" (3 ângulos) e "Alto da Sé noturno" (2 ângulos).
+> Assets pré-requisito: sheets de Calu, Tico+Chico, Seu Sereno; cenários-base "Ladeira encantada" (3 ângulos) e "Alto da Sé noturno" (2 ângulos).
 
 | # | Tempo | Bloco | Personagens | Cenário-base |
 |---|---|---|---|---|
@@ -13,9 +13,9 @@
 | 5 | 0:27–0:35 | Descoberta | Tico+Chico | Beco |
 | 6 | 0:35–0:42 | Descoberta | Calu, Tico | Ladeira ang. C |
 | 7 | 0:42–0:50 | Descoberta | sombras gigantes | Ladeira ang. B |
-| 8 | 0:50–0:58 | Revelação | Calu, Tico, HMN de costas | Alto da Sé ang. A |
-| 9 | 0:58–1:08 | Revelação | HMN | Alto da Sé close |
-| 10 | 1:08–1:15 | Revelação | HMN | Alto da Sé ang. B |
+| 8 | 0:50–0:58 | Revelação | Calu, Tico, Seu Sereno de costas | Alto da Sé ang. A |
+| 9 | 0:58–1:08 | Revelação | Seu Sereno | Alto da Sé close |
+| 10 | 1:08–1:15 | Revelação | Seu Sereno | Alto da Sé ang. B |
 | 11 | 1:15–1:22 | Revelação | Calu | Alto da Sé (contra-plano) |
 | 12 | 1:22–1:30 | Cliffhanger | todos | Alto da Sé ang. A |
 
@@ -31,7 +31,7 @@
 ### Plano 2 — A sombra
 - **Keyframe (EN):** `Same street, a HUGE mysterious shadow gliding across the facades between two colonial houses, source unseen. Low wide angle. Scene emotion: mystery (not fear).`
 - **Motion:** `The giant shadow slides slowly across the wall, left to right. Camera: static. No cuts.`
-- **Áudio:** NARRAÇÃO: *"...que à meia-noite, quando a última janela se apaga... a cidade acorda."* + primeira nota de frevo distante
+- **Áudio:** NARRAÇÃO: *"...que quando o último lampião se acende... a cidade acorda."* + primeira nota de frevo distante
 
 ### Plano 3 — Calu na janela
 - **Keyframe (EN):** `CALU peeking out of an opened colonial window at night, wide curious eyes, moonlight on his face. Medium close-up from street level. Scene emotion: curiosity.`
@@ -59,17 +59,17 @@
 - **Áudio:** NARRAÇÃO: *"E quanto mais alto eles subiam... maior ficava o segredo."*
 
 ### Plano 8 — O gigante imóvel
-- **Keyframe (EN):** `Alto da Sé square at night: the HOMEM DA MEIA-NOITE stands motionless in the center, BACK to camera, towering against the full moon; the two small boys frozen at the edge of the square. Extreme wide shot. Scene emotion: suspense (gentle).`
+- **Keyframe (EN):** `Alto da Sé square at night: SEU SERENO stands motionless in the center, BACK to camera, towering against the full moon; the two small boys frozen at the edge of the square. Extreme wide shot. Scene emotion: suspense (gentle).`
 - **Motion:** `Everything still; only confetti drifts and the boys breathe. Camera: very slow push-in. No cuts.`
 - **Áudio:** o frevo CESSA; silêncio; um sino badala UMA vez
 
 ### Plano 9 — O despertar
-- **Keyframe (EN):** `Close-up of the HOMEM DA MEIA-NOITE's face in profile, eyes just LIGHTING UP like two warm lanterns, top hat rising slightly. Scene emotion: magical awakening.`
-- **Motion:** `Eyes glow up gradually, hat lifts a few centimeters, head straightens with dignity. Camera: static. No cuts.`
+- **Keyframe (EN):** `Close-up of SEU SERENO's face in profile, eyes just LIGHTING UP like two warm lanterns, fireflies waking up on the brim of his straw hat. Scene emotion: magical awakening.`
+- **Motion:** `Eyes glow up gradually, fireflies take off from the hat, head straightens with dignity. Camera: static. No cuts.`
 - **Áudio:** SFX mágico suave (partículas douradas) + nota grave sustentada
 
 ### Plano 10 — A virada
-- **Keyframe (EN):** `The HOMEM DA MEIA-NOITE mid-turn, rotating slowly toward camera with slow almost-century-old dignity, golden particles around him. Low angle medium-wide shot. Scene emotion: majesty.`
+- **Keyframe (EN):** `SEU SERENO mid-turn, rotating slowly toward camera with slow grandfatherly dignity, golden particles around him. Low angle medium-wide shot. Scene emotion: majesty.`
 - **Motion:** `The giant completes his turn to face the camera, very slow and graceful. Camera: static low angle. No cuts.`
 - **Áudio:** ranger suave de madeira/papel machê; coração batendo (sutil)
 
@@ -79,9 +79,9 @@
 - **Áudio:** silêncio absoluto (o plano inteiro segura a respiração)
 
 ### Plano 12 — A pergunta
-- **Keyframe (EN):** `Extreme wide shot: the HOMEM DA MEIA-NOITE gently leaning down toward the two tiny boys, immense and kind against the full moon over Alto da Sé. Scene emotion: the beginning of everything.`
+- **Keyframe (EN):** `Extreme wide shot: SEU SERENO gently leaning down toward the two tiny boys, immense and kind against the full moon over Alto da Sé. Scene emotion: the beginning of everything.`
 - **Motion:** `The giant leans down slowly, gently. Camera: static. No cuts.`
-- **Áudio:** HOMEM DA MEIA-NOITE (V.O., grave e caloroso): *"Você consegue ver a gente?"* → corte para preto → 1 batida de frevo → cartela **OLINDA ENCANTADA**
+- **Áudio:** SEU SERENO (V.O., grave e caloroso): *"Você consegue ver a gente?"* → corte para preto → 1 batida de frevo → cartela **OLINDA ENCANTADA**
 
 -----
 
@@ -90,7 +90,7 @@
 1. Cenários-base: Ladeira (ang. A/B/C + beco + janela de casario) e Alto da Sé (ang. A/B) — 7 imagens
 2. Keyframes: 12 (4 variações cada via MCP → escolher 1) 
 3. Vídeos: 12 clipes de 5–10s (**só sobre keyframes aprovados**)
-4. Narração: 6 falas de narrador + 1 fala do HMN (ElevenLabs)
+4. Narração: 6 falas de narrador + 1 fala de Seu Sereno (ElevenLabs)
 5. Música: 1 frevo instrumental suave ~100s com curva (distante → cresce → cessa → batida final) — Suno
 6. SFX: grilos, sino, madeirinha, partículas, passos
 
